@@ -21,21 +21,21 @@ public class MainActivity extends AppCompatActivity {
             return insets;
         });
 
-        Note note1 = new Note();
-        Note note2 = new Note();
-        User user1 = new User();
+        TextNote  note1 = new TextNote();
+       TextNote note2 = new TextNote();
+       User user1 = new User();
 
-        note1.title = "my";
-        note1.content = "hello";
-        note1.createdData = "17.07.1970";
-        note1.getSummery();
+        note1.setTitle("my");
+        note1.setContent("hello");
+        note1.createdData =  "17.07.1970";
+        note1.getSummary();
 
-        note2.title = "name";
-        note2.content = "word";
-        note2.createdData = "7.07.1980";
-        note2.getSummery();
+        note2.setTitle ("name");
+        note2.setContent("word");
+        note2.createdData = "7.07.)1980";
+        note2.getSummary();
 
-        user1.username = "name";
+        user1.setUsername = "name";
         user1.password = "password";
         user1.uid = "uid";
         user1.login();

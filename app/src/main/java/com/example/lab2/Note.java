@@ -1,12 +1,19 @@
 package com.example.lab2;
 
-public class Note {
+public abstract class Note {
 
-    String title;
-    String content;
-    String createdData;
-    void getSummery(){
-        System.out.println(title+content+createdData);
+    private String  title ;
+    public String createdData;
+    public  String setContent;
+    public  void  getSummary(){
+
+
+    }
+    public String getTitle(){
+        return title;
+    }
+    public  void  setTitle(String newTitle){
+        this . title = newTitle;
 
     }
 }

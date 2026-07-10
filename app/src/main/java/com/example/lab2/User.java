@@ -2,7 +2,7 @@ package com.example.lab2;
 
 public class User {
      //Attribute
-    String username;
+    String setUsername;
     String password;
     String uid;
     //Methood
